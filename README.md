@@ -18,6 +18,12 @@ I have customised the following file that may break updates:
 I am not using categories for posts at present. This may change for guides. Categories provide uri prefixes. 
 Example: Use the category Music to add /music/post to the uri.
 
+## Local Setup
+
+- `bundle add webrick`
+
+
+
 ---
 
 # Credits
